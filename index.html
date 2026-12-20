@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M. Sanjeeda Ramsha | Embedded Hardware &amp; Firmware Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of an electronics and communication engineering graduate working in embedded hardware, PCB/PCBA and firmware. Sections for about, skills, projects, services and contact. Dark terminal-style design with teal accents, similar to an embedded engineer developer portfolio.">
+<style>
+:root{color-scheme:dark;--bg:#050a07;--card:#0b140e;--line:#173321;--tx:#e8f5ec;--mut:#8fae9a;--ac:#00e676;--ac2:#7dffb0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.card:hover{border-color:var(--ac);box-shadow:0 0 18px rgba(0,230,118,.15)}
+h1 span,.stats b{text-shadow:0 0 22px rgba(0,230,118,.45)}
+.bar{margin-bottom:16px}.bar div{display:flex;justify-content:space-between;font-size:14px;margin-bottom:5px}.bar div span:last-child{color:var(--ac)}
+.bar i{display:block;height:8px;border-radius:8px;background:var(--line);overflow:hidden}.bar i b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));border-radius:8px;transition:width 1.4s ease}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;flex-wrap:wrap;gap:8px}
+nav b{color:var(--ac)}
+nav ul{display:flex;gap:18px;list-style:none;padding:0;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+nav a:hover{color:var(--ac)}
+section{padding:70px 5vw;max-width:1100px;margin:auto}
+.tag{color:var(--ac);font-size:13px;letter-spacing:.12em;margin-bottom:6px}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:28px}
+#home{min-height:82vh;display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(38px,8vw,72px);line-height:1.05;letter-spacing:-.02em}
+h1 span{color:var(--ac)}
+.sub{font-size:clamp(16px,2.4vw,22px);color:var(--mut);margin:14px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:11px 22px;border-radius:8px;border:1px solid var(--ac);font-weight:600}
+.btn.p{background:var(--ac);color:var(--bg)}
+.btn:hover{opacity:.85}
+.stats{display:flex;gap:36px;margin-top:44px;flex-wrap:wrap}
+.stats div b{display:block;font-size:34px;color:var(--ac)}
+.stats div{color:var(--mut);font-size:13px}
+.status{margin-top:30px;color:var(--ac2);font-size:13px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.about{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.about p{margin-bottom:14px;color:var(--mut)}
+.about strong{color:var(--tx)}
+.term{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;font-size:13px;line-height:1.7;overflow-x:auto}
+.term i{color:var(--ac);font-style:normal}.term em{color:var(--ac2);font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:20px;color:var(--ac)}
+.pid{font-size:12px;color:var(--ac2);margin-bottom:6px}
+.exp{border-left:2px solid var(--ac);padding-left:18px;margin-bottom:22px}
+.exp small{color:var(--mut)}
+.exp ul{padding-left:18px;color:var(--mut);font-size:15px;margin-top:6px}
+form{display:grid;gap:12px;margin-top:20px}
+input,textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px;color:var(--tx);font:inherit;width:100%}
+button{cursor:pointer;font:inherit}
+.links a{display:block;padding:6px 0;color:var(--mut)}
+.links a b{color:var(--ac);margin-right:8px;font-size:12px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:30px 5vw;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><a href="#home" class="mono"><b>SR</b>.dev</a>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<section id="home">
+<div class="tag mono">EMBEDDED HARDWARE // PCB / PCBA // FIRMWARE</div>
+<h1>M. SANJEEDA<br><span>RAMSHA</span></h1>
+<p class="sub">ECE Graduate | Embedded Hardware &amp; Firmware Engineer</p>
+<div class="btns"><a class="btn p" href="#projects">See My Work</a><a class="btn" href="#contact">Contact Me</a></div>
+<div class="stats mono"><div><b>9+</b>Months Industry Exp.</div><div><b>5</b>Projects</div><div><b>4</b>Protocols</div><div><b>5</b>MCU Platforms</div></div>
+<div class="status mono">&gt; PCB_ANALYSIS: OK &nbsp; JTAG_FLASH: OK &nbsp; UART/SPI/I2C/CAN: READY</div>
+</section>
+
+<section id="about">
+<div class="tag mono">&gt; WHO AM I</div><h2>About Me</h2>
+<div class="about">
+<div>
+<p><strong>Electronics &amp; Communication Engineering</strong> graduate (2026, 80%) with hands-on experience in <strong>embedded hardware, PCB/PCBA analysis, BLDC motor testing and JTAG firmware flashing</strong>.</p>
+<p>I work comfortably with microcontrollers such as <strong>STM32, ESP32, PIC and Arduino</strong>, and I combine hardware debugging with customer-facing technical coordination.</p>
+<p>I'm looking for an entry-level <strong>Embedded Systems / Firmware Engineer</strong> role in controller development, product development, applications engineering and system-level integration.</p>
+</div>
+<div class="term mono">
+<i>$</i> whoami<br>sanjeeda_ramsha@embedded<br><br>
+<i>$</i> cat profile.json<br>{<br>
+&nbsp;&nbsp;"role": "Embedded Hardware / Firmware",<br>
+&nbsp;&nbsp;"mcu": ["STM32","ESP32","PIC","Arduino"],<br>
+&nbsp;&nbsp;"focus": "PCB/PCBA &amp; BLDC control boards",<br>
+&nbsp;&nbsp;"protocols": ["UART","SPI","I2C","CAN"],<br>
+&nbsp;&nbsp;"degree": "B.Tech ECE, 2026"<br>}<br><br>
+<i>$</i> status<br><em>&#10003; Open to entry-level opportunities</em>
+</div></div>
+</section>
+
+<section id="skills">
+<div class="tag mono">&gt; TECHNICAL STACK</div><h2>Skills &amp; Expertise</h2>
+<div class="grid">
+<div class="card"><h3>Programming</h3><div class="chips"><span class="chip">C</span><span class="chip">Embedded C</span><span class="chip">Python (Basic)</span><span class="chip">Linux (Basic)</span></div></div>
+<div class="card"><h3>Microcontrollers</h3><div class="chips"><span class="chip">STM32</span><span class="chip">ESP32</span><span class="chip">ESP8266</span><span class="chip">PIC16F877A</span><span class="chip">Arduino</span></div></div>
+<div class="card"><h3>Electronics &amp; Hardware</h3><div class="chips"><span class="chip">PCB Analysis</span><span class="chip">PCBA Testing</span><span class="chip">BLDC Motors</span><span class="chip">Soldering</span><span class="chip">Oscilloscope</span><span class="chip">Multimeter</span></div></div>
+<div class="card"><h3>Software &amp; Tools</h3><div class="chips"><span class="chip">KiCad</span><span class="chip">STM32CubeIDE</span><span class="chip">MPLAB</span><span class="chip">MATLAB</span><span class="chip">Arduino IDE</span><span class="chip">Blynk</span><span class="chip">PICSIM Lab</span><span class="chip">SAP SD</span></div></div>
+<div class="card"><h3>Protocols</h3><div class="chips"><span class="chip">UART</span><span class="chip">SPI</span><span class="chip">I2C</span><span class="chip">CAN</span></div></div>
+<div class="card"><h3>Business &amp; Communication</h3><div class="chips"><span class="chip">Requirement Analysis</span><span class="chip">RFQ &amp; BOM</span><span class="chip">Technical Coordination</span><span class="chip">Cross-functional</span></div></div>
+</div>
+</section>
+
+<section id="proficiency" style="padding-top:0">
+<div class="tag mono">&gt; PROFICIENCY</div><h2>Skill Levels</h2>
+<div class="card">
+<div class="bar"><div><span>PCB Analysis &amp; Debugging</span><span>85%</span></div><i><b data-w="85"></b></i></div>
+<div class="bar"><div><span>Embedded C</span><span>80%</span></div><i><b data-w="80"></b></i></div>
+<div class="bar"><div><span>UART / SPI / I2C / CAN</span><span>75%</span></div><i><b data-w="75"></b></i></div>
+<div class="bar"><div><span>STM32 / ARM</span><span>70%</span></div><i><b data-w="70"></b></i></div>
+<div class="bar"><div><span>MATLAB</span><span>70%</span></div><i><b data-w="70"></b></i></div>
+<div class="bar"><div><span>KiCad / PCB Design</span><span>65%</span></div><i><b data-w="65"></b></i></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="tag mono">&gt; CAREER</div><h2>Experience</h2>
+<div class="exp"><h3>Graduate Engineer Trainee, Business Development</h3><small class="mono">Kryon Technologies &middot; Sep 2026 – Present</small>
+<ul><li>Meet customers to understand PCB requirements and coordinate next steps with engineering.</li><li>Handle RFQs, gather project details and follow up with internal teams for quotation inputs.</li><li>Drive NDA documentation to completion with customers and internal teams.</li><li>Create Sales Orders and process Delivery Orders in SAP.</li></ul></div>
+<div class="exp"><h3>Engineering Intern, Electronics Manufacturing &amp; Hardware Analysis</h3><small class="mono">Kryon Technologies &middot; Apr 2026 – Aug 2026</small>
+<ul><li>PCB-level fault analysis and debugging of BLDC motor control boards using schematics, power supply, multimeter and oscilloscope.</li><li>Analyzed PWM signals, controller supply voltages and MOSFET/IPM gate-drive circuits to find hardware faults.</li><li>Performed PCB firmware flashing with JTAG tools; assisted with soldering, testing and functional verification.</li><li>Assisted with BLDC resistance, performance and back-EMF measurements during quality testing.</li></ul></div>
+</section>
+
+<section id="projects">
+<div class="tag mono">&gt; PORTFOLIO</div><h2>Featured Projects</h2>
+<div class="grid">
+<div class="card"><div class="pid mono">PROJECT_01 &#9679; COMPLETE</div><h3>BLDC Motor Control PCB Troubleshooting</h3><p>Analyzed control PCBs from the SMT line and traced the failure to missing PWM signals from the microcontroller to the IPM gate drivers, using voltage and signal-level checks across both sections.</p><div class="chips"><span class="chip">PWM</span><span class="chip">IPM</span><span class="chip">Oscilloscope</span><span class="chip">Fault Analysis</span></div></div>
+<div class="card"><div class="pid mono">PROJECT_02 &#9679; COMPLETE</div><h3>Home Automation using NodeMCU</h3><p>IoT home automation system where a NodeMCU drives relay modules to switch appliances, controlled remotely from the Blynk app over Wi-Fi.</p><div class="chips"><span class="chip">NodeMCU</span><span class="chip">Relay</span><span class="chip">Blynk</span><span class="chip">IoT</span></div></div>
+<div class="card"><div class="pid mono">PROJECT_03 &#9679; COMPLETE</div><h3>Lung Cancer Detection using MATLAB</h3><p>MATLAB-based image processing project for detecting lung cancer from medical scan images.</p><div class="chips"><span class="chip">MATLAB</span><span class="chip">Image Processing</span></div></div>
+<div class="card"><div class="pid mono">PROJECT_04 &#9679; COMPLETE</div><h3>Washing Machine Display System</h3><p>PIC16F877A washing machine display simulated in PICSIM Lab, with mode-based control logic, water-level indication and dynamic washing-time calculation. Programmed in MPLAB with XC8.</p><div class="chips"><span class="chip">PIC16F877A</span><span class="chip">MPLAB</span><span class="chip">XC8</span></div></div>
+<div class="card"><div class="pid mono">PROJECT_05 &#9679; COMPLETE</div><h3>MP3 Tag Reader</h3><p>Command-line tool in C that reads and writes MP3 files, parsing ID3 metadata with file pointers and structured data handling, with careful string and dynamic memory management.</p><div class="chips"><span class="chip">C</span><span class="chip">File I/O</span><span class="chip">ID3</span></div></div>
+</div>
+</section>
+
+<section id="services">
+<div class="tag mono">&gt; WHAT I OFFER</div><h2>What I Can Do</h2>
+<div class="grid">
+<div class="card"><h3>Embedded &amp; Firmware</h3><p>Embedded C on STM32, ESP32, PIC and Arduino, including peripheral interfacing over UART, SPI, I2C and CAN.</p></div>
+<div class="card"><h3>PCB/PCBA Analysis &amp; Debugging</h3><p>Fault finding on control boards with schematics, oscilloscope and multimeter, plus JTAG flashing and functional verification.</p></div>
+<div class="card"><h3>PCB Design</h3><p>Schematic capture and PCB layout fundamentals in KiCad.</p></div>
+<div class="card"><h3>Customer &amp; Technical Coordination</h3><p>Turning customer PCB requirements, RFQs and BOMs into clear inputs for the engineering team.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="tag mono">&gt; GET IN TOUCH</div><h2>Contact Me</h2>
+<div class="grid">
+<div class="links card">
+<a href="mailto:msanjeedaramsha@gmail.com"><b class="mono">EMAIL</b>msanjeedaramsha@gmail.com</a>
+<a href="tel:+918247394281"><b class="mono">PHONE</b>+91 82473 94281</a>
+<a href="https://linkedin.com/in/sanjeeda-ramsha-" target="_blank" rel="noopener"><b class="mono">LINKEDIN</b>linkedin.com/in/sanjeeda-ramsha-</a>
+</div>
+<div class="card"><form id="f">
+<input id="n" placeholder="Your name" required>
+<input id="e" type="email" placeholder="Your email" required>
+<input id="s" placeholder="Subject">
+<textarea id="m" rows="4" placeholder="Message" required></textarea>
+<button class="btn p" type="submit">Send Message</button>
+</form></div>
+</div>
+</section>
+
+<footer class="mono">&copy; 2026 M. Sanjeeda Ramsha. All rights reserved. | Built for Embedded Systems</footer>
+
+<script>
+document.querySelectorAll('.stats b').forEach(function(el){var t=el.textContent,n=parseInt(t),p=t.indexOf('+')>-1?'+':'',c=0;el.textContent='0';var iv=setInterval(function(){c++;el.textContent=c+(c>=n?p:'');if(c>=n)clearInterval(iv)},900/n)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.width=e.target.dataset.w+'%'}})},{threshold:.3});
+document.querySelectorAll('.bar b').forEach(function(b){io.observe(b)});
+document.getElementById('f').addEventListener('submit',function(ev){
+ev.preventDefault();
+var g=function(i){return document.getElementById(i).value};
+var body=g('m')+'\n\nFrom: '+g('n')+' ('+g('e')+')';
+location.href='mailto:msanjeedaramsha@gmail.com?subject='+encodeURIComponent(g('s')||'Portfolio enquiry')+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
